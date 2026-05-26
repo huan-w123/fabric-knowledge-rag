@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# 模型文件 (太大)
+model/
+
+# 日志
+logs/
+
+# 向量库 (可重建)
+data/vector_store/
+
+# 环境变量
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# 前端
+static/node_modules/
+static/.next/

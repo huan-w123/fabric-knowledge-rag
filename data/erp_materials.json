@@ -1,0 +1,3541 @@
+[
+  {
+    "material_code": "FAB-2024-0001",
+    "fabric_name": "精梳纯棉府绸",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 180,
+      "width_cm": 150,
+      "density_warp": 133,
+      "density_weft": 72,
+      "yarn_warp": "40s",
+      "yarn_weft": "40s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "华孚色纺",
+    "price_per_meter": 14.5,
+    "moq_meters": 800,
+    "lead_time_days": 15,
+    "season": "春夏",
+    "usage": [
+      "衬衫",
+      "连衣裙"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "透气",
+      "柔软"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0002",
+    "fabric_name": "丝光棉平纹",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 160,
+      "width_cm": 155,
+      "density_warp": 140,
+      "density_weft": 80,
+      "yarn_warp": "60s",
+      "yarn_weft": "60s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "溢达集团",
+    "price_per_meter": 17.1,
+    "moq_meters": 1000,
+    "lead_time_days": 23,
+    "season": "秋冬",
+    "usage": [
+      "高档衬衫",
+      "T恤"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "光泽",
+      "柔软",
+      "抗皱"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0003",
+    "fabric_name": "纯棉斜纹卡其",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 250,
+      "width_cm": 150,
+      "density_warp": 128,
+      "density_weft": 60,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "申洲国际",
+    "price_per_meter": 19.6,
+    "moq_meters": 1500,
+    "lead_time_days": 16,
+    "season": "四季",
+    "usage": [
+      "裤装",
+      "夹克"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "耐磨",
+      "挺括"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0004",
+    "fabric_name": "纯棉弹力府绸",
+    "composition": "97%棉 3%氨纶",
+    "specs": {
+      "weight_gm2": 170,
+      "width_cm": 148,
+      "density_warp": 133,
+      "density_weft": 72,
+      "yarn_warp": "40s",
+      "yarn_weft": "40s+40D"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "万事利",
+    "price_per_meter": 22.2,
+    "moq_meters": 2000,
+    "lead_time_days": 24,
+    "season": "春夏",
+    "usage": [
+      "修身衬衫"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "弹性",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0005",
+    "fabric_name": "全棉牛仔布",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 340,
+      "width_cm": 150,
+      "density_warp": 80,
+      "density_weft": 46,
+      "yarn_warp": "10s",
+      "yarn_weft": "10s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "如意集团",
+    "price_per_meter": 24.7,
+    "moq_meters": 3000,
+    "lead_time_days": 17,
+    "season": "春夏",
+    "usage": [
+      "牛仔裤",
+      "外套"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "耐磨",
+      "硬挺"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0006",
+    "fabric_name": "有机棉汗布",
+    "composition": "100%有机棉",
+    "specs": {
+      "weight_gm2": 180,
+      "width_cm": 180,
+      "yarn_warp": "32s",
+      "yarn_weft": "32s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "百隆东方",
+    "price_per_meter": 27.2,
+    "moq_meters": 5000,
+    "lead_time_days": 10,
+    "season": "秋冬",
+    "usage": [
+      "婴儿服",
+      "T恤"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "亲肤",
+      "环保"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0007",
+    "fabric_name": "精梳棉双面布",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 220,
+      "width_cm": 160,
+      "yarn_warp": "32s",
+      "yarn_weft": "32s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "新野纺织",
+    "price_per_meter": 29.8,
+    "moq_meters": 500,
+    "lead_time_days": 18,
+    "season": "四季",
+    "usage": [
+      "卫衣",
+      "运动裤"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "保暖",
+      "柔软"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0008",
+    "fabric_name": "纯棉巴厘纱",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 80,
+      "width_cm": 140,
+      "density_warp": 100,
+      "density_weft": 90,
+      "yarn_warp": "80s",
+      "yarn_weft": "80s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "凤竹纺织",
+    "price_per_meter": 32.3,
+    "moq_meters": 800,
+    "lead_time_days": 26,
+    "season": "春夏",
+    "usage": [
+      "夏季衬衫",
+      "围巾"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "超薄",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0009",
+    "fabric_name": "高支棉府绸",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 120,
+      "width_cm": 150,
+      "density_warp": 160,
+      "density_weft": 90,
+      "yarn_warp": "80s/2",
+      "yarn_weft": "80s/2"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "联发纺织",
+    "price_per_meter": 34.8,
+    "moq_meters": 1000,
+    "lead_time_days": 19,
+    "season": "春夏",
+    "usage": [
+      "高档衬衫"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "细腻",
+      "光泽"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0010",
+    "fabric_name": "棉粘混纺平纹",
+    "composition": "70%棉 30%粘胶",
+    "specs": {
+      "weight_gm2": 160,
+      "width_cm": 150,
+      "density_warp": 120,
+      "density_weft": 70,
+      "yarn_warp": "40s",
+      "yarn_weft": "40s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "华纺股份",
+    "price_per_meter": 37.4,
+    "moq_meters": 1500,
+    "lead_time_days": 12,
+    "season": "秋冬",
+    "usage": [
+      "连衣裙",
+      "衬衫"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "吸湿",
+      "垂感"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0011",
+    "fabric_name": "棉涤CVC府绸",
+    "composition": "60%棉 40%涤",
+    "specs": {
+      "weight_gm2": 170,
+      "width_cm": 150,
+      "density_warp": 133,
+      "density_weft": 72,
+      "yarn_warp": "45s",
+      "yarn_weft": "45s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "美欣达",
+    "price_per_meter": 39.9,
+    "moq_meters": 2000,
+    "lead_time_days": 20,
+    "season": "四季",
+    "usage": [
+      "工装衬衫"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "抗皱",
+      "耐磨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0012",
+    "fabric_name": "精梳棉罗纹",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 200,
+      "width_cm": 150,
+      "yarn_warp": "32s",
+      "yarn_weft": "32s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "台华新材",
+    "price_per_meter": 42.5,
+    "moq_meters": 3000,
+    "lead_time_days": 13,
+    "season": "春夏",
+    "usage": [
+      "T恤领口",
+      "袖口"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "弹性",
+      "柔软"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0013",
+    "fabric_name": "全棉帆布",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 360,
+      "width_cm": 148,
+      "density_warp": 80,
+      "density_weft": 46,
+      "yarn_warp": "21s/2",
+      "yarn_weft": "21s/2"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "辅仁纺织",
+    "price_per_meter": 12.0,
+    "moq_meters": 5000,
+    "lead_time_days": 21,
+    "season": "春夏",
+    "usage": [
+      "包袋",
+      "鞋面"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "厚实",
+      "耐磨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0014",
+    "fabric_name": "棉麻混纺布",
+    "composition": "55%亚麻 45%棉",
+    "specs": {
+      "weight_gm2": 150,
+      "width_cm": 150,
+      "density_warp": 80,
+      "density_weft": 60,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "金太阳纺织",
+    "price_per_meter": 14.5,
+    "moq_meters": 500,
+    "lead_time_days": 29,
+    "season": "秋冬",
+    "usage": [
+      "夏季外套",
+      "裙装"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "透气",
+      "自然感"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0015",
+    "fabric_name": "纯棉泡泡纱",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 140,
+      "width_cm": 145,
+      "yarn_warp": "40s",
+      "yarn_weft": "40s"
+    },
+    "category": "棉织物",
+    "subcategory": "棉织物",
+    "supplier": "鲁泰纺织",
+    "price_per_meter": 17.1,
+    "moq_meters": 800,
+    "lead_time_days": 7,
+    "season": "四季",
+    "usage": [
+      "夏季衬衫",
+      "童装"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "肌理感",
+      "凉爽"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0016",
+    "fabric_name": "纯亚麻平纹",
+    "composition": "100%亚麻",
+    "specs": {
+      "weight_gm2": 160,
+      "width_cm": 140,
+      "density_warp": 60,
+      "density_weft": 56,
+      "yarn_warp": "14s",
+      "yarn_weft": "14s"
+    },
+    "category": "麻织物",
+    "subcategory": "麻织物",
+    "supplier": "华孚色纺",
+    "price_per_meter": 29.5,
+    "moq_meters": 1000,
+    "lead_time_days": 15,
+    "season": "春夏",
+    "usage": [
+      "衬衫",
+      "连衣裙"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "透气",
+      "挺括",
+      "抑菌"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0017",
+    "fabric_name": "水洗亚麻",
+    "composition": "100%亚麻",
+    "specs": {
+      "weight_gm2": 180,
+      "width_cm": 140,
+      "density_warp": 60,
+      "density_weft": 56,
+      "yarn_warp": "14s",
+      "yarn_weft": "14s"
+    },
+    "category": "麻织物",
+    "subcategory": "麻织物",
+    "supplier": "溢达集团",
+    "price_per_meter": 33.4,
+    "moq_meters": 1500,
+    "lead_time_days": 23,
+    "season": "春夏",
+    "usage": [
+      "休闲衬衫",
+      "裤装"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "柔软",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0018",
+    "fabric_name": "色织亚麻",
+    "composition": "100%亚麻",
+    "specs": {
+      "weight_gm2": 170,
+      "width_cm": 140,
+      "density_warp": 60,
+      "density_weft": 60,
+      "yarn_warp": "14s",
+      "yarn_weft": "14s"
+    },
+    "category": "麻织物",
+    "subcategory": "麻织物",
+    "supplier": "申洲国际",
+    "price_per_meter": 37.2,
+    "moq_meters": 2000,
+    "lead_time_days": 16,
+    "season": "秋冬",
+    "usage": [
+      "高档外套",
+      "裙装"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "色牢度好",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0019",
+    "fabric_name": "苎麻平布",
+    "composition": "100%苎麻",
+    "specs": {
+      "weight_gm2": 140,
+      "width_cm": 130,
+      "density_warp": 56,
+      "density_weft": 52,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "麻织物",
+    "subcategory": "麻织物",
+    "supplier": "万事利",
+    "price_per_meter": 41.1,
+    "moq_meters": 3000,
+    "lead_time_days": 24,
+    "season": "四季",
+    "usage": [
+      "夏季服装",
+      "家居"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "挺括",
+      "抗菌"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0020",
+    "fabric_name": "亚麻棉混纺",
+    "composition": "55%亚麻 45%棉",
+    "specs": {
+      "weight_gm2": 150,
+      "width_cm": 150,
+      "density_warp": 80,
+      "density_weft": 60,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "麻织物",
+    "subcategory": "麻织物",
+    "supplier": "如意集团",
+    "price_per_meter": 44.9,
+    "moq_meters": 5000,
+    "lead_time_days": 17,
+    "season": "春夏",
+    "usage": [
+      "衬衫",
+      "裤装"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "柔软",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0021",
+    "fabric_name": "亚麻粘胶混纺",
+    "composition": "50%亚麻 50%粘胶",
+    "specs": {
+      "weight_gm2": 160,
+      "width_cm": 150,
+      "density_warp": 72,
+      "density_weft": 64,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "麻织物",
+    "subcategory": "麻织物",
+    "supplier": "百隆东方",
+    "price_per_meter": 48.8,
+    "moq_meters": 500,
+    "lead_time_days": 10,
+    "season": "春夏",
+    "usage": [
+      "连衣裙"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "垂感",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0022",
+    "fabric_name": "粗亚麻帆布",
+    "composition": "100%亚麻",
+    "specs": {
+      "weight_gm2": 300,
+      "width_cm": 150,
+      "density_warp": 36,
+      "density_weft": 36,
+      "yarn_warp": "8s",
+      "yarn_weft": "8s"
+    },
+    "category": "麻织物",
+    "subcategory": "麻织物",
+    "supplier": "新野纺织",
+    "price_per_meter": 52.6,
+    "moq_meters": 800,
+    "lead_time_days": 18,
+    "season": "秋冬",
+    "usage": [
+      "包袋",
+      "装饰"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "粗犷",
+      "耐用"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0023",
+    "fabric_name": "亚麻弹力布",
+    "composition": "97%亚麻 3%氨纶",
+    "specs": {
+      "weight_gm2": 170,
+      "width_cm": 145,
+      "density_warp": 60,
+      "density_weft": 56,
+      "yarn_warp": "14s",
+      "yarn_weft": "14s+40D"
+    },
+    "category": "麻织物",
+    "subcategory": "麻织物",
+    "supplier": "凤竹纺织",
+    "price_per_meter": 56.5,
+    "moq_meters": 1000,
+    "lead_time_days": 26,
+    "season": "四季",
+    "usage": [
+      "修身裤装"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "弹性",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0024",
+    "fabric_name": "亚麻色织格",
+    "composition": "100%亚麻",
+    "specs": {
+      "weight_gm2": 160,
+      "width_cm": 140,
+      "density_warp": 60,
+      "density_weft": 60,
+      "yarn_warp": "14s",
+      "yarn_weft": "14s"
+    },
+    "category": "麻织物",
+    "subcategory": "麻织物",
+    "supplier": "联发纺织",
+    "price_per_meter": 60.3,
+    "moq_meters": 1500,
+    "lead_time_days": 19,
+    "season": "春夏",
+    "usage": [
+      "衬衫",
+      "桌布"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "色织",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0025",
+    "fabric_name": "亚麻天丝混纺",
+    "composition": "50%亚麻 50%天丝",
+    "specs": {
+      "weight_gm2": 150,
+      "width_cm": 150,
+      "density_warp": 72,
+      "density_weft": 68,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "麻织物",
+    "subcategory": "麻织物",
+    "supplier": "华纺股份",
+    "price_per_meter": 64.2,
+    "moq_meters": 2000,
+    "lead_time_days": 12,
+    "season": "春夏",
+    "usage": [
+      "高档衬衫"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "柔软",
+      "光泽"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0026",
+    "fabric_name": "真丝电力纺",
+    "composition": "100%桑蚕丝",
+    "specs": {
+      "weight_gm2": 70,
+      "width_cm": 114,
+      "yarn_warp": "20/22D",
+      "yarn_weft": "20/22D"
+    },
+    "category": "丝织物",
+    "subcategory": "丝织物",
+    "supplier": "美欣达",
+    "price_per_meter": 45.0,
+    "moq_meters": 3000,
+    "lead_time_days": 20,
+    "season": "秋冬",
+    "usage": [
+      "衬衫",
+      "丝巾"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "柔滑",
+      "光泽"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0027",
+    "fabric_name": "真丝双绉",
+    "composition": "100%桑蚕丝",
+    "specs": {
+      "weight_gm2": 85,
+      "width_cm": 114,
+      "yarn_warp": "20/22D",
+      "yarn_weft": "20/22D"
+    },
+    "category": "丝织物",
+    "subcategory": "丝织物",
+    "supplier": "台华新材",
+    "price_per_meter": 64.6,
+    "moq_meters": 5000,
+    "lead_time_days": 13,
+    "season": "四季",
+    "usage": [
+      "连衣裙",
+      "衬衫"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "弹性绉纹"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0028",
+    "fabric_name": "真丝素绉缎",
+    "composition": "100%桑蚕丝",
+    "specs": {
+      "weight_gm2": 90,
+      "width_cm": 114,
+      "yarn_warp": "20/22D",
+      "yarn_weft": "20/22D"
+    },
+    "category": "丝织物",
+    "subcategory": "丝织物",
+    "supplier": "辅仁纺织",
+    "price_per_meter": 84.2,
+    "moq_meters": 500,
+    "lead_time_days": 21,
+    "season": "春夏",
+    "usage": [
+      "礼服",
+      "睡衣"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "高光泽",
+      "顺滑"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0029",
+    "fabric_name": "真丝乔其纱",
+    "composition": "100%桑蚕丝",
+    "specs": {
+      "weight_gm2": 45,
+      "width_cm": 114,
+      "yarn_warp": "20/22D",
+      "yarn_weft": "20/22D"
+    },
+    "category": "丝织物",
+    "subcategory": "丝织物",
+    "supplier": "金太阳纺织",
+    "price_per_meter": 103.8,
+    "moq_meters": 800,
+    "lead_time_days": 29,
+    "season": "春夏",
+    "usage": [
+      "婚纱",
+      "丝巾"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "轻薄",
+      "飘逸"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0030",
+    "fabric_name": "真丝斜纹绸",
+    "composition": "100%桑蚕丝",
+    "specs": {
+      "weight_gm2": 80,
+      "width_cm": 114,
+      "yarn_warp": "20/22D",
+      "yarn_weft": "20/22D"
+    },
+    "category": "丝织物",
+    "subcategory": "丝织物",
+    "supplier": "鲁泰纺织",
+    "price_per_meter": 123.5,
+    "moq_meters": 1000,
+    "lead_time_days": 7,
+    "season": "秋冬",
+    "usage": [
+      "领带",
+      "方巾"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "挺括",
+      "质感"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0031",
+    "fabric_name": "桑波缎",
+    "composition": "100%桑蚕丝",
+    "specs": {
+      "weight_gm2": 105,
+      "width_cm": 114,
+      "yarn_warp": "40/44D",
+      "yarn_weft": "40/44D"
+    },
+    "category": "丝织物",
+    "subcategory": "丝织物",
+    "supplier": "华孚色纺",
+    "price_per_meter": 143.1,
+    "moq_meters": 1500,
+    "lead_time_days": 15,
+    "season": "四季",
+    "usage": [
+      "旗袍",
+      "礼服"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "厚重",
+      "华丽"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0032",
+    "fabric_name": "柞蚕丝纺",
+    "composition": "100%柞蚕丝",
+    "specs": {
+      "weight_gm2": 75,
+      "width_cm": 114,
+      "yarn_warp": "20/22D",
+      "yarn_weft": "20/22D"
+    },
+    "category": "丝织物",
+    "subcategory": "丝织物",
+    "supplier": "溢达集团",
+    "price_per_meter": 162.7,
+    "moq_meters": 2000,
+    "lead_time_days": 23,
+    "season": "春夏",
+    "usage": [
+      "衬衫",
+      "内衣"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "透气",
+      "天然"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0033",
+    "fabric_name": "真丝弹力缎",
+    "composition": "95%桑蚕丝 5%氨纶",
+    "specs": {
+      "weight_gm2": 95,
+      "width_cm": 114,
+      "yarn_warp": "20/22D",
+      "yarn_weft": "20/22D+20D"
+    },
+    "category": "丝织物",
+    "subcategory": "丝织物",
+    "supplier": "申洲国际",
+    "price_per_meter": 182.3,
+    "moq_meters": 3000,
+    "lead_time_days": 16,
+    "season": "春夏",
+    "usage": [
+      "修身礼服"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "弹性",
+      "光泽"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0034",
+    "fabric_name": "真丝欧根纱",
+    "composition": "100%桑蚕丝",
+    "specs": {
+      "weight_gm2": 40,
+      "width_cm": 114,
+      "yarn_warp": "20/22D",
+      "yarn_weft": "20/22D"
+    },
+    "category": "丝织物",
+    "subcategory": "丝织物",
+    "supplier": "万事利",
+    "price_per_meter": 201.9,
+    "moq_meters": 5000,
+    "lead_time_days": 24,
+    "season": "秋冬",
+    "usage": [
+      "婚纱",
+      "装饰"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "硬挺",
+      "透明"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0035",
+    "fabric_name": "双宫丝面料",
+    "composition": "100%双宫丝",
+    "specs": {
+      "weight_gm2": 100,
+      "width_cm": 114,
+      "yarn_warp": "40/44D",
+      "yarn_weft": "40/44D"
+    },
+    "category": "丝织物",
+    "subcategory": "丝织物",
+    "supplier": "如意集团",
+    "price_per_meter": 221.5,
+    "moq_meters": 500,
+    "lead_time_days": 17,
+    "season": "四季",
+    "usage": [
+      "外套",
+      "裙装"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "粗节",
+      "质感"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0036",
+    "fabric_name": "精纺羊毛哔叽",
+    "composition": "100%羊毛",
+    "specs": {
+      "weight_gm2": 220,
+      "width_cm": 150,
+      "density_warp": 120,
+      "density_weft": 90,
+      "yarn_warp": "60s/2",
+      "yarn_weft": "60s/2"
+    },
+    "category": "毛织物",
+    "subcategory": "毛织物",
+    "supplier": "百隆东方",
+    "price_per_meter": 228.1,
+    "moq_meters": 800,
+    "lead_time_days": 10,
+    "season": "春夏",
+    "usage": [
+      "西装",
+      "制服"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "挺括",
+      "抗皱"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0037",
+    "fabric_name": "羊毛华达呢",
+    "composition": "100%羊毛",
+    "specs": {
+      "weight_gm2": 260,
+      "width_cm": 150,
+      "density_warp": 130,
+      "density_weft": 85,
+      "yarn_warp": "50s/2",
+      "yarn_weft": "50s/2"
+    },
+    "category": "毛织物",
+    "subcategory": "毛织物",
+    "supplier": "新野纺织",
+    "price_per_meter": 245.4,
+    "moq_meters": 1000,
+    "lead_time_days": 18,
+    "season": "春夏",
+    "usage": [
+      "风衣",
+      "西裤"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "紧密",
+      "挺括"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0038",
+    "fabric_name": "精纺羊毛凡立丁",
+    "composition": "100%羊毛",
+    "specs": {
+      "weight_gm2": 180,
+      "width_cm": 150,
+      "density_warp": 100,
+      "density_weft": 80,
+      "yarn_warp": "70s/2",
+      "yarn_weft": "70s/2"
+    },
+    "category": "毛织物",
+    "subcategory": "毛织物",
+    "supplier": "凤竹纺织",
+    "price_per_meter": 262.7,
+    "moq_meters": 1500,
+    "lead_time_days": 26,
+    "season": "秋冬",
+    "usage": [
+      "夏季西装"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "轻薄",
+      "滑爽"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0039",
+    "fabric_name": "羊绒大衣呢",
+    "composition": "100%山羊绒",
+    "specs": {
+      "weight_gm2": 380,
+      "width_cm": 150,
+      "density_warp": 70,
+      "density_weft": 60,
+      "yarn_warp": "40s/2",
+      "yarn_weft": "40s/2"
+    },
+    "category": "毛织物",
+    "subcategory": "毛织物",
+    "supplier": "联发纺织",
+    "price_per_meter": 55.0,
+    "moq_meters": 2000,
+    "lead_time_days": 19,
+    "season": "四季",
+    "usage": [
+      "大衣",
+      "外套"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "保暖",
+      "柔软"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0040",
+    "fabric_name": "毛涤混纺西装料",
+    "composition": "70%羊毛 30%涤纶",
+    "specs": {
+      "weight_gm2": 240,
+      "width_cm": 150,
+      "density_warp": 120,
+      "density_weft": 85,
+      "yarn_warp": "50s/2",
+      "yarn_weft": "50s/2"
+    },
+    "category": "毛织物",
+    "subcategory": "毛织物",
+    "supplier": "华纺股份",
+    "price_per_meter": 72.3,
+    "moq_meters": 3000,
+    "lead_time_days": 12,
+    "season": "春夏",
+    "usage": [
+      "西装",
+      "西裤"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "抗皱",
+      "耐磨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0041",
+    "fabric_name": "毛锦混纺呢",
+    "composition": "80%羊毛 20%锦纶",
+    "specs": {
+      "weight_gm2": 280,
+      "width_cm": 150,
+      "density_warp": 100,
+      "density_weft": 75,
+      "yarn_warp": "40s/2",
+      "yarn_weft": "40s/2"
+    },
+    "category": "毛织物",
+    "subcategory": "毛织物",
+    "supplier": "美欣达",
+    "price_per_meter": 89.6,
+    "moq_meters": 5000,
+    "lead_time_days": 20,
+    "season": "春夏",
+    "usage": [
+      "大衣",
+      "外套"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "耐磨",
+      "保暖"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0042",
+    "fabric_name": "羊驼毛混纺",
+    "composition": "60%羊毛 40%羊驼毛",
+    "specs": {
+      "weight_gm2": 320,
+      "width_cm": 150,
+      "density_warp": 80,
+      "density_weft": 65,
+      "yarn_warp": "40s/2",
+      "yarn_weft": "40s/2"
+    },
+    "category": "毛织物",
+    "subcategory": "毛织物",
+    "supplier": "台华新材",
+    "price_per_meter": 106.9,
+    "moq_meters": 500,
+    "lead_time_days": 13,
+    "season": "秋冬",
+    "usage": [
+      "高档大衣"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "蓬松",
+      "保暖"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0043",
+    "fabric_name": "美利奴羊毛针织",
+    "composition": "100%美利奴羊毛",
+    "specs": {
+      "weight_gm2": 200,
+      "width_cm": 160,
+      "yarn_warp": "48s/2",
+      "yarn_weft": "48s/2"
+    },
+    "category": "毛织物",
+    "subcategory": "毛织物",
+    "supplier": "辅仁纺织",
+    "price_per_meter": 124.2,
+    "moq_meters": 800,
+    "lead_time_days": 21,
+    "season": "四季",
+    "usage": [
+      "针织衫",
+      "内衣"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "柔软",
+      "亲肤"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0044",
+    "fabric_name": "马海毛混纺",
+    "composition": "65%马海毛 35%羊毛",
+    "specs": {
+      "weight_gm2": 250,
+      "width_cm": 150,
+      "density_warp": 70,
+      "density_weft": 60,
+      "yarn_warp": "26s/2",
+      "yarn_weft": "26s/2"
+    },
+    "category": "毛织物",
+    "subcategory": "毛织物",
+    "supplier": "金太阳纺织",
+    "price_per_meter": 141.5,
+    "moq_meters": 1000,
+    "lead_time_days": 29,
+    "season": "春夏",
+    "usage": [
+      "毛衣",
+      "外套"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "蓬松",
+      "光泽"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0045",
+    "fabric_name": "精纺羊毛薄花呢",
+    "composition": "100%羊毛",
+    "specs": {
+      "weight_gm2": 190,
+      "width_cm": 150,
+      "density_warp": 100,
+      "density_weft": 80,
+      "yarn_warp": "60s/2",
+      "yarn_weft": "60s/2"
+    },
+    "category": "毛织物",
+    "subcategory": "毛织物",
+    "supplier": "鲁泰纺织",
+    "price_per_meter": 158.8,
+    "moq_meters": 1500,
+    "lead_time_days": 7,
+    "season": "春夏",
+    "usage": [
+      "西装",
+      "裙装"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "轻薄",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0046",
+    "fabric_name": "涤纶塔夫绸",
+    "composition": "100%涤纶",
+    "specs": {
+      "weight_gm2": 60,
+      "width_cm": 150,
+      "density_warp": 120,
+      "density_weft": 90,
+      "yarn_warp": "50D",
+      "yarn_weft": "50D"
+    },
+    "category": "涤纶",
+    "subcategory": "涤纶",
+    "supplier": "华孚色纺",
+    "price_per_meter": 21.2,
+    "moq_meters": 2000,
+    "lead_time_days": 15,
+    "season": "秋冬",
+    "usage": [
+      "羽绒服",
+      "里布"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "光滑",
+      "防绒"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0047",
+    "fabric_name": "涤纶仿棉平纹",
+    "composition": "100%涤纶",
+    "specs": {
+      "weight_gm2": 110,
+      "width_cm": 150,
+      "density_warp": 100,
+      "density_weft": 80,
+      "yarn_warp": "75D",
+      "yarn_weft": "75D"
+    },
+    "category": "涤纶",
+    "subcategory": "涤纶",
+    "supplier": "溢达集团",
+    "price_per_meter": 23.5,
+    "moq_meters": 3000,
+    "lead_time_days": 23,
+    "season": "四季",
+    "usage": [
+      "衬衫",
+      "连衣裙"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "抗皱",
+      "易打理"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0048",
+    "fabric_name": "涤纶弹力雪纺",
+    "composition": "97%涤纶 3%氨纶",
+    "specs": {
+      "weight_gm2": 90,
+      "width_cm": 150,
+      "yarn_warp": "75D",
+      "yarn_weft": "75D+40D"
+    },
+    "category": "涤纶",
+    "subcategory": "涤纶",
+    "supplier": "申洲国际",
+    "price_per_meter": 25.8,
+    "moq_meters": 5000,
+    "lead_time_days": 16,
+    "season": "春夏",
+    "usage": [
+      "连衣裙",
+      "围巾"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "飘逸",
+      "弹性"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0049",
+    "fabric_name": "涤纶四面弹",
+    "composition": "95%涤纶 5%氨纶",
+    "specs": {
+      "weight_gm2": 200,
+      "width_cm": 155,
+      "yarn_warp": "150D",
+      "yarn_weft": "150D+40D"
+    },
+    "category": "涤纶",
+    "subcategory": "涤纶",
+    "supplier": "万事利",
+    "price_per_meter": 28.1,
+    "moq_meters": 500,
+    "lead_time_days": 24,
+    "season": "春夏",
+    "usage": [
+      "运动服",
+      "瑜伽裤"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "高弹",
+      "速干"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0050",
+    "fabric_name": "涤纶针织汗布",
+    "composition": "100%涤纶",
+    "specs": {
+      "weight_gm2": 160,
+      "width_cm": 175,
+      "yarn_warp": "75D/72F",
+      "yarn_weft": "75D/72F"
+    },
+    "category": "涤纶",
+    "subcategory": "涤纶",
+    "supplier": "如意集团",
+    "price_per_meter": 30.4,
+    "moq_meters": 800,
+    "lead_time_days": 17,
+    "season": "秋冬",
+    "usage": [
+      "运动T恤",
+      "POLO衫"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "吸湿速干"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0051",
+    "fabric_name": "阻燃涤纶梭织",
+    "composition": "100%阻燃涤纶",
+    "specs": {
+      "weight_gm2": 250,
+      "width_cm": 150,
+      "density_warp": 80,
+      "density_weft": 60,
+      "yarn_warp": "300D",
+      "yarn_weft": "300D"
+    },
+    "category": "涤纶",
+    "subcategory": "涤纶",
+    "supplier": "百隆东方",
+    "price_per_meter": 32.7,
+    "moq_meters": 1000,
+    "lead_time_days": 10,
+    "season": "四季",
+    "usage": [
+      "工装",
+      "防护服"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "阻燃",
+      "耐磨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0052",
+    "fabric_name": "涤纶色丁",
+    "composition": "100%涤纶",
+    "specs": {
+      "weight_gm2": 120,
+      "width_cm": 150,
+      "density_warp": 120,
+      "density_weft": 60,
+      "yarn_warp": "75D",
+      "yarn_weft": "150D"
+    },
+    "category": "涤纶",
+    "subcategory": "涤纶",
+    "supplier": "新野纺织",
+    "price_per_meter": 5.0,
+    "moq_meters": 1500,
+    "lead_time_days": 18,
+    "season": "春夏",
+    "usage": [
+      "礼服",
+      "里布"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "光泽",
+      "顺滑"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0053",
+    "fabric_name": "涤纶牛津布",
+    "composition": "100%涤纶",
+    "specs": {
+      "weight_gm2": 210,
+      "width_cm": 150,
+      "density_warp": 60,
+      "density_weft": 50,
+      "yarn_warp": "300D",
+      "yarn_weft": "300D"
+    },
+    "category": "涤纶",
+    "subcategory": "涤纶",
+    "supplier": "凤竹纺织",
+    "price_per_meter": 7.3,
+    "moq_meters": 2000,
+    "lead_time_days": 26,
+    "season": "春夏",
+    "usage": [
+      "箱包",
+      "帐篷"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "耐磨",
+      "防水"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0054",
+    "fabric_name": "抗静电涤纶绸",
+    "composition": "99%涤纶 1%导电丝",
+    "specs": {
+      "weight_gm2": 80,
+      "width_cm": 150,
+      "density_warp": 110,
+      "density_weft": 85,
+      "yarn_warp": "68D",
+      "yarn_weft": "68D"
+    },
+    "category": "涤纶",
+    "subcategory": "涤纶",
+    "supplier": "联发纺织",
+    "price_per_meter": 9.6,
+    "moq_meters": 3000,
+    "lead_time_days": 19,
+    "season": "秋冬",
+    "usage": [
+      "洁净室服装"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "防静电"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0055",
+    "fabric_name": "UPF50+防晒涤纶",
+    "composition": "100%涤纶(防紫外线整理)",
+    "specs": {
+      "weight_gm2": 120,
+      "width_cm": 150,
+      "density_warp": 120,
+      "density_weft": 90,
+      "yarn_warp": "50D",
+      "yarn_weft": "50D"
+    },
+    "category": "涤纶",
+    "subcategory": "涤纶",
+    "supplier": "华纺股份",
+    "price_per_meter": 11.9,
+    "moq_meters": 5000,
+    "lead_time_days": 12,
+    "season": "四季",
+    "usage": [
+      "防晒服",
+      "户外服装"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "防紫外线",
+      "轻薄"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0056",
+    "fabric_name": "锦纶塔丝隆",
+    "composition": "100%锦纶",
+    "specs": {
+      "weight_gm2": 100,
+      "width_cm": 150,
+      "density_warp": 120,
+      "density_weft": 60,
+      "yarn_warp": "70D",
+      "yarn_weft": "160D"
+    },
+    "category": "锦纶",
+    "subcategory": "锦纶",
+    "supplier": "美欣达",
+    "price_per_meter": 27.3,
+    "moq_meters": 500,
+    "lead_time_days": 20,
+    "season": "春夏",
+    "usage": [
+      "羽绒服",
+      "棉服"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "耐磨",
+      "防绒"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0057",
+    "fabric_name": "尼龙四面弹",
+    "composition": "92%锦纶 8%氨纶",
+    "specs": {
+      "weight_gm2": 200,
+      "width_cm": 155,
+      "yarn_warp": "70D",
+      "yarn_weft": "70D+40D"
+    },
+    "category": "锦纶",
+    "subcategory": "锦纶",
+    "supplier": "台华新材",
+    "price_per_meter": 30.4,
+    "moq_meters": 800,
+    "lead_time_days": 13,
+    "season": "春夏",
+    "usage": [
+      "运动紧身衣",
+      "泳衣"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "高弹",
+      "耐磨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0058",
+    "fabric_name": "锦纶牛津布",
+    "composition": "100%锦纶",
+    "specs": {
+      "weight_gm2": 230,
+      "width_cm": 150,
+      "density_warp": 50,
+      "density_weft": 40,
+      "yarn_warp": "400D",
+      "yarn_weft": "400D"
+    },
+    "category": "锦纶",
+    "subcategory": "锦纶",
+    "supplier": "辅仁纺织",
+    "price_per_meter": 33.5,
+    "moq_meters": 1000,
+    "lead_time_days": 21,
+    "season": "秋冬",
+    "usage": [
+      "箱包",
+      "鞋面"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "超耐磨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0059",
+    "fabric_name": "尼丝纺",
+    "composition": "100%锦纶",
+    "specs": {
+      "weight_gm2": 55,
+      "width_cm": 150,
+      "density_warp": 130,
+      "density_weft": 100,
+      "yarn_warp": "40D",
+      "yarn_weft": "40D"
+    },
+    "category": "锦纶",
+    "subcategory": "锦纶",
+    "supplier": "金太阳纺织",
+    "price_per_meter": 36.5,
+    "moq_meters": 1500,
+    "lead_time_days": 29,
+    "season": "四季",
+    "usage": [
+      "羽绒服面料"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "轻薄",
+      "防绒"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0060",
+    "fabric_name": "尼龙四面弹春亚纺",
+    "composition": "90%锦纶 10%氨纶",
+    "specs": {
+      "weight_gm2": 150,
+      "width_cm": 155,
+      "density_warp": 110,
+      "density_weft": 80,
+      "yarn_warp": "70D",
+      "yarn_weft": "70D+40D"
+    },
+    "category": "锦纶",
+    "subcategory": "锦纶",
+    "supplier": "鲁泰纺织",
+    "price_per_meter": 39.6,
+    "moq_meters": 2000,
+    "lead_time_days": 7,
+    "season": "春夏",
+    "usage": [
+      "户外冲锋衣"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "弹性",
+      "防水"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0061",
+    "fabric_name": "锦棉混纺斜纹",
+    "composition": "70%棉 30%锦纶",
+    "specs": {
+      "weight_gm2": 240,
+      "width_cm": 150,
+      "density_warp": 100,
+      "density_weft": 60,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "锦纶",
+    "subcategory": "锦纶",
+    "supplier": "华孚色纺",
+    "price_per_meter": 42.7,
+    "moq_meters": 3000,
+    "lead_time_days": 15,
+    "season": "春夏",
+    "usage": [
+      "工装",
+      "户外裤"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "耐磨",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0062",
+    "fabric_name": "冰凉丝锦纶",
+    "composition": "100%锦纶(凉感)",
+    "specs": {
+      "weight_gm2": 140,
+      "width_cm": 160,
+      "yarn_warp": "68D/48F",
+      "yarn_weft": "68D/48F"
+    },
+    "category": "锦纶",
+    "subcategory": "锦纶",
+    "supplier": "溢达集团",
+    "price_per_meter": 45.8,
+    "moq_meters": 5000,
+    "lead_time_days": 23,
+    "season": "秋冬",
+    "usage": [
+      "夏季T恤",
+      "内衣"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "凉感",
+      "速干"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0063",
+    "fabric_name": "再生锦纶面料",
+    "composition": "100%再生锦纶(ECONYL)",
+    "specs": {
+      "weight_gm2": 170,
+      "width_cm": 155,
+      "yarn_warp": "70D",
+      "yarn_weft": "70D"
+    },
+    "category": "锦纶",
+    "subcategory": "锦纶",
+    "supplier": "申洲国际",
+    "price_per_meter": 48.8,
+    "moq_meters": 500,
+    "lead_time_days": 16,
+    "season": "四季",
+    "usage": [
+      "泳衣",
+      "运动服"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "环保",
+      "耐磨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0064",
+    "fabric_name": "锦纶印花皱",
+    "composition": "100%锦纶",
+    "specs": {
+      "weight_gm2": 85,
+      "width_cm": 150,
+      "density_warp": 100,
+      "density_weft": 80,
+      "yarn_warp": "50D",
+      "yarn_weft": "50D"
+    },
+    "category": "锦纶",
+    "subcategory": "锦纶",
+    "supplier": "万事利",
+    "price_per_meter": 51.9,
+    "moq_meters": 800,
+    "lead_time_days": 24,
+    "season": "春夏",
+    "usage": [
+      "连衣裙",
+      "衬衫"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "皱感",
+      "飘逸"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0065",
+    "fabric_name": "尼龙66耐磨布",
+    "composition": "100%尼龙66",
+    "specs": {
+      "weight_gm2": 260,
+      "width_cm": 150,
+      "density_warp": 45,
+      "density_weft": 38,
+      "yarn_warp": "420D",
+      "yarn_weft": "420D"
+    },
+    "category": "锦纶",
+    "subcategory": "锦纶",
+    "supplier": "如意集团",
+    "price_per_meter": 15.0,
+    "moq_meters": 1000,
+    "lead_time_days": 17,
+    "season": "春夏",
+    "usage": [
+      "户外背包",
+      "帐篷底"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "超耐磨",
+      "抗撕裂"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0066",
+    "fabric_name": "T/C涤棉府绸",
+    "composition": "65%涤 35%棉",
+    "specs": {
+      "weight_gm2": 140,
+      "width_cm": 150,
+      "density_warp": 133,
+      "density_weft": 72,
+      "yarn_warp": "45s",
+      "yarn_weft": "45s"
+    },
+    "category": "混纺",
+    "subcategory": "混纺",
+    "supplier": "百隆东方",
+    "price_per_meter": 18.8,
+    "moq_meters": 1500,
+    "lead_time_days": 10,
+    "season": "秋冬",
+    "usage": [
+      "工装衬衫",
+      "校服"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "抗皱",
+      "耐磨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0067",
+    "fabric_name": "T/R涤粘平纹",
+    "composition": "65%涤 35%粘胶",
+    "specs": {
+      "weight_gm2": 200,
+      "width_cm": 150,
+      "density_warp": 90,
+      "density_weft": 70,
+      "yarn_warp": "32s/2",
+      "yarn_weft": "32s/2"
+    },
+    "category": "混纺",
+    "subcategory": "混纺",
+    "supplier": "新野纺织",
+    "price_per_meter": 22.7,
+    "moq_meters": 2000,
+    "lead_time_days": 18,
+    "season": "四季",
+    "usage": [
+      "西装",
+      "西裤"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "挺括",
+      "抗皱"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0068",
+    "fabric_name": "腈棉混纺",
+    "composition": "50%腈纶 50%棉",
+    "specs": {
+      "weight_gm2": 220,
+      "width_cm": 150,
+      "density_warp": 90,
+      "density_weft": 72,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "混纺",
+    "subcategory": "混纺",
+    "supplier": "凤竹纺织",
+    "price_per_meter": 26.5,
+    "moq_meters": 3000,
+    "lead_time_days": 26,
+    "season": "春夏",
+    "usage": [
+      "针织衫",
+      "卫衣"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "保暖",
+      "蓬松"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0069",
+    "fabric_name": "莫代尔棉混纺",
+    "composition": "50%莫代尔 50%棉",
+    "specs": {
+      "weight_gm2": 180,
+      "width_cm": 160,
+      "yarn_warp": "40s",
+      "yarn_weft": "40s"
+    },
+    "category": "混纺",
+    "subcategory": "混纺",
+    "supplier": "联发纺织",
+    "price_per_meter": 30.4,
+    "moq_meters": 5000,
+    "lead_time_days": 19,
+    "season": "春夏",
+    "usage": [
+      "内衣",
+      "T恤"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "超柔软",
+      "吸湿"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0070",
+    "fabric_name": "天丝棉混纺",
+    "composition": "50%天丝 50%棉",
+    "specs": {
+      "weight_gm2": 160,
+      "width_cm": 150,
+      "density_warp": 120,
+      "density_weft": 80,
+      "yarn_warp": "40s",
+      "yarn_weft": "40s"
+    },
+    "category": "混纺",
+    "subcategory": "混纺",
+    "supplier": "华纺股份",
+    "price_per_meter": 34.2,
+    "moq_meters": 500,
+    "lead_time_days": 12,
+    "season": "秋冬",
+    "usage": [
+      "衬衫",
+      "连衣裙"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "柔软",
+      "光泽",
+      "环保"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0071",
+    "fabric_name": "竹纤维棉混纺",
+    "composition": "60%竹纤维 40%棉",
+    "specs": {
+      "weight_gm2": 170,
+      "width_cm": 165,
+      "yarn_warp": "40s",
+      "yarn_weft": "40s"
+    },
+    "category": "混纺",
+    "subcategory": "混纺",
+    "supplier": "美欣达",
+    "price_per_meter": 38.1,
+    "moq_meters": 800,
+    "lead_time_days": 20,
+    "season": "四季",
+    "usage": [
+      "内衣",
+      "毛巾"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "抗菌",
+      "柔软"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0072",
+    "fabric_name": "毛腈混纺",
+    "composition": "50%羊毛 50%腈纶",
+    "specs": {
+      "weight_gm2": 260,
+      "width_cm": 150,
+      "density_warp": 80,
+      "density_weft": 70,
+      "yarn_warp": "32s/2",
+      "yarn_weft": "32s/2"
+    },
+    "category": "混纺",
+    "subcategory": "混纺",
+    "supplier": "台华新材",
+    "price_per_meter": 41.9,
+    "moq_meters": 1000,
+    "lead_time_days": 13,
+    "season": "春夏",
+    "usage": [
+      "毛衣",
+      "围巾"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "保暖",
+      "蓬松"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0073",
+    "fabric_name": "麻涤混纺",
+    "composition": "55%亚麻 45%涤纶",
+    "specs": {
+      "weight_gm2": 170,
+      "width_cm": 150,
+      "density_warp": 80,
+      "density_weft": 70,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "混纺",
+    "subcategory": "混纺",
+    "supplier": "辅仁纺织",
+    "price_per_meter": 45.8,
+    "moq_meters": 1500,
+    "lead_time_days": 21,
+    "season": "春夏",
+    "usage": [
+      "夏季西装",
+      "衬衫"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "抗皱",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0074",
+    "fabric_name": "锦棉弹力",
+    "composition": "65%棉 30%锦纶 5%氨纶",
+    "specs": {
+      "weight_gm2": 230,
+      "width_cm": 150,
+      "density_warp": 90,
+      "density_weft": 60,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s+40D"
+    },
+    "category": "混纺",
+    "subcategory": "混纺",
+    "supplier": "金太阳纺织",
+    "price_per_meter": 49.6,
+    "moq_meters": 2000,
+    "lead_time_days": 29,
+    "season": "秋冬",
+    "usage": [
+      "休闲裤",
+      "夹克"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "弹性",
+      "耐磨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0075",
+    "fabric_name": "四面弹复合",
+    "composition": "85%锦纶 15%氨纶",
+    "specs": {
+      "weight_gm2": 280,
+      "width_cm": 155,
+      "yarn_warp": "70D",
+      "yarn_weft": "70D+70D"
+    },
+    "category": "混纺",
+    "subcategory": "混纺",
+    "supplier": "鲁泰纺织",
+    "price_per_meter": 53.5,
+    "moq_meters": 3000,
+    "lead_time_days": 7,
+    "season": "四季",
+    "usage": [
+      "瑜伽服",
+      "运动内衣"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "高弹",
+      "塑形"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0076",
+    "fabric_name": "防水透湿PU膜",
+    "composition": "100%涤纶+PU膜",
+    "specs": {
+      "weight_gm2": 150,
+      "width_cm": 150,
+      "density_warp": 120,
+      "density_weft": 90,
+      "yarn_warp": "50D",
+      "yarn_weft": "50D"
+    },
+    "category": "功能性",
+    "subcategory": "功能性",
+    "supplier": "华孚色纺",
+    "price_per_meter": 70.8,
+    "moq_meters": 5000,
+    "lead_time_days": 15,
+    "season": "春夏",
+    "usage": [
+      "冲锋衣",
+      "户外裤"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "防水",
+      "透湿"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0077",
+    "fabric_name": "抗菌银离子面料",
+    "composition": "100%涤纶(银离子)",
+    "specs": {
+      "weight_gm2": 170,
+      "width_cm": 160,
+      "yarn_warp": "75D",
+      "yarn_weft": "75D"
+    },
+    "category": "功能性",
+    "subcategory": "功能性",
+    "supplier": "溢达集团",
+    "price_per_meter": 75.4,
+    "moq_meters": 500,
+    "lead_time_days": 23,
+    "season": "春夏",
+    "usage": [
+      "医疗服",
+      "运动服"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "抗菌",
+      "防臭"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0078",
+    "fabric_name": "防静电洁净服面料",
+    "composition": "99%涤纶 1%导电丝",
+    "specs": {
+      "weight_gm2": 110,
+      "width_cm": 150,
+      "density_warp": 110,
+      "density_weft": 85,
+      "yarn_warp": "68D",
+      "yarn_weft": "68D+导电丝"
+    },
+    "category": "功能性",
+    "subcategory": "功能性",
+    "supplier": "申洲国际",
+    "price_per_meter": 20.0,
+    "moq_meters": 800,
+    "lead_time_days": 16,
+    "season": "秋冬",
+    "usage": [
+      "洁净室",
+      "电子厂"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "防静电",
+      "无尘"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0079",
+    "fabric_name": "阻燃棉面料",
+    "composition": "100%棉(阻燃整理)",
+    "specs": {
+      "weight_gm2": 280,
+      "width_cm": 150,
+      "density_warp": 80,
+      "density_weft": 60,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "功能性",
+    "subcategory": "功能性",
+    "supplier": "万事利",
+    "price_per_meter": 24.6,
+    "moq_meters": 1000,
+    "lead_time_days": 24,
+    "season": "四季",
+    "usage": [
+      "焊接服",
+      "消防服"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "阻燃",
+      "耐高温"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0080",
+    "fabric_name": "凉感冰丝面料",
+    "composition": "100%锦纶(凉感)",
+    "specs": {
+      "weight_gm2": 150,
+      "width_cm": 165,
+      "yarn_warp": "68D/48F",
+      "yarn_weft": "68D/48F"
+    },
+    "category": "功能性",
+    "subcategory": "功能性",
+    "supplier": "如意集团",
+    "price_per_meter": 29.2,
+    "moq_meters": 1500,
+    "lead_time_days": 17,
+    "season": "春夏",
+    "usage": [
+      "夏季T恤",
+      "床品"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "凉感",
+      "丝滑"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0081",
+    "fabric_name": "远红外保健面料",
+    "composition": "100%涤纶(远红外)",
+    "specs": {
+      "weight_gm2": 180,
+      "width_cm": 160,
+      "yarn_warp": "75D",
+      "yarn_weft": "75D"
+    },
+    "category": "功能性",
+    "subcategory": "功能性",
+    "supplier": "百隆东方",
+    "price_per_meter": 33.8,
+    "moq_meters": 2000,
+    "lead_time_days": 10,
+    "season": "春夏",
+    "usage": [
+      "内衣",
+      "护具"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "远红外",
+      "保暖"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0082",
+    "fabric_name": "防紫外线弹力布",
+    "composition": "92%锦纶 8%氨纶(UPF50+)",
+    "specs": {
+      "weight_gm2": 180,
+      "width_cm": 155,
+      "yarn_warp": "70D",
+      "yarn_weft": "70D+40D"
+    },
+    "category": "功能性",
+    "subcategory": "功能性",
+    "supplier": "新野纺织",
+    "price_per_meter": 38.5,
+    "moq_meters": 3000,
+    "lead_time_days": 18,
+    "season": "秋冬",
+    "usage": [
+      "防晒服",
+      "泳衣"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "防紫外线",
+      "弹性"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0083",
+    "fabric_name": "吸湿速干针织",
+    "composition": "100%涤纶(异形截面)",
+    "specs": {
+      "weight_gm2": 150,
+      "width_cm": 175,
+      "yarn_warp": "75D/72F",
+      "yarn_weft": "75D/72F"
+    },
+    "category": "功能性",
+    "subcategory": "功能性",
+    "supplier": "凤竹纺织",
+    "price_per_meter": 43.1,
+    "moq_meters": 5000,
+    "lead_time_days": 26,
+    "season": "四季",
+    "usage": [
+      "运动T恤",
+      "跑步服"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "速干",
+      "不粘身"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0084",
+    "fabric_name": "防风透气复合",
+    "composition": "面:100%锦纶 底:TPU膜",
+    "specs": {
+      "weight_gm2": 180,
+      "width_cm": 150,
+      "density_warp": 120,
+      "density_weft": 90,
+      "yarn_warp": "70D",
+      "yarn_weft": "70D"
+    },
+    "category": "功能性",
+    "subcategory": "功能性",
+    "supplier": "联发纺织",
+    "price_per_meter": 47.7,
+    "moq_meters": 500,
+    "lead_time_days": 19,
+    "season": "春夏",
+    "usage": [
+      "软壳外套",
+      "骑行服"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "防风",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0085",
+    "fabric_name": "抗菌防螨棉",
+    "composition": "100%棉(抗菌防螨整理)",
+    "specs": {
+      "weight_gm2": 180,
+      "width_cm": 160,
+      "yarn_warp": "40s",
+      "yarn_weft": "40s"
+    },
+    "category": "功能性",
+    "subcategory": "功能性",
+    "supplier": "华纺股份",
+    "price_per_meter": 52.3,
+    "moq_meters": 800,
+    "lead_time_days": 12,
+    "season": "春夏",
+    "usage": [
+      "婴儿服",
+      "床品"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "抗菌",
+      "防螨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0086",
+    "fabric_name": "精梳棉珠地布",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 220,
+      "width_cm": 180,
+      "yarn_warp": "32s",
+      "yarn_weft": "32s"
+    },
+    "category": "针织",
+    "subcategory": "针织",
+    "supplier": "美欣达",
+    "price_per_meter": 48.8,
+    "moq_meters": 1000,
+    "lead_time_days": 20,
+    "season": "秋冬",
+    "usage": [
+      "POLO衫",
+      "运动装"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "透气",
+      "挺括"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0087",
+    "fabric_name": "纯棉毛圈布",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 260,
+      "width_cm": 175,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "针织",
+    "subcategory": "针织",
+    "supplier": "台华新材",
+    "price_per_meter": 53.1,
+    "moq_meters": 1500,
+    "lead_time_days": 13,
+    "season": "四季",
+    "usage": [
+      "卫衣",
+      "卫裤"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "保暖",
+      "柔软"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0088",
+    "fabric_name": "人棉氨纶汗布",
+    "composition": "95%粘胶 5%氨纶",
+    "specs": {
+      "weight_gm2": 190,
+      "width_cm": 165,
+      "yarn_warp": "40s",
+      "yarn_weft": "40s+20D"
+    },
+    "category": "针织",
+    "subcategory": "针织",
+    "supplier": "辅仁纺织",
+    "price_per_meter": 57.3,
+    "moq_meters": 2000,
+    "lead_time_days": 21,
+    "season": "春夏",
+    "usage": [
+      "T恤",
+      "连衣裙"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "垂感",
+      "弹性"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0089",
+    "fabric_name": "涤氨双面磨毛",
+    "composition": "92%涤纶 8%氨纶",
+    "specs": {
+      "weight_gm2": 240,
+      "width_cm": 160,
+      "yarn_warp": "75D",
+      "yarn_weft": "75D+40D"
+    },
+    "category": "针织",
+    "subcategory": "针织",
+    "supplier": "金太阳纺织",
+    "price_per_meter": 61.5,
+    "moq_meters": 3000,
+    "lead_time_days": 29,
+    "season": "春夏",
+    "usage": [
+      "瑜伽服",
+      "打底衫"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "柔软",
+      "弹性"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0090",
+    "fabric_name": "全棉鱼鳞布",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 280,
+      "width_cm": 170,
+      "yarn_warp": "21s",
+      "yarn_weft": "16s"
+    },
+    "category": "针织",
+    "subcategory": "针织",
+    "supplier": "鲁泰纺织",
+    "price_per_meter": 65.8,
+    "moq_meters": 5000,
+    "lead_time_days": 7,
+    "season": "秋冬",
+    "usage": [
+      "卫衣",
+      "外套"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "厚实",
+      "保暖"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0091",
+    "fabric_name": "锦氨高弹针织",
+    "composition": "80%锦纶 20%氨纶",
+    "specs": {
+      "weight_gm2": 220,
+      "width_cm": 155,
+      "yarn_warp": "70D",
+      "yarn_weft": "70D+70D"
+    },
+    "category": "针织",
+    "subcategory": "针织",
+    "supplier": "华孚色纺",
+    "price_per_meter": 15.0,
+    "moq_meters": 500,
+    "lead_time_days": 15,
+    "season": "四季",
+    "usage": [
+      "运动内衣",
+      "紧身衣"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "高弹",
+      "回复"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0092",
+    "fabric_name": "莫代尔氨纶汗布",
+    "composition": "95%莫代尔 5%氨纶",
+    "specs": {
+      "weight_gm2": 190,
+      "width_cm": 165,
+      "yarn_warp": "50s",
+      "yarn_weft": "50s+20D"
+    },
+    "category": "针织",
+    "subcategory": "针织",
+    "supplier": "溢达集团",
+    "price_per_meter": 19.2,
+    "moq_meters": 800,
+    "lead_time_days": 23,
+    "season": "春夏",
+    "usage": [
+      "内衣",
+      "家居服"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "超柔软",
+      "弹性"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0093",
+    "fabric_name": "天丝莫代尔混纺针织",
+    "composition": "50%天丝 50%莫代尔",
+    "specs": {
+      "weight_gm2": 170,
+      "width_cm": 170,
+      "yarn_warp": "50s",
+      "yarn_weft": "50s"
+    },
+    "category": "针织",
+    "subcategory": "针织",
+    "supplier": "申洲国际",
+    "price_per_meter": 23.5,
+    "moq_meters": 1000,
+    "lead_time_days": 16,
+    "season": "春夏",
+    "usage": [
+      "高档T恤",
+      "睡衣"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "柔软",
+      "丝滑"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0094",
+    "fabric_name": "人字纹针织提花",
+    "composition": "100%涤纶",
+    "specs": {
+      "weight_gm2": 200,
+      "width_cm": 165,
+      "yarn_warp": "150D",
+      "yarn_weft": "150D"
+    },
+    "category": "针织",
+    "subcategory": "针织",
+    "supplier": "万事利",
+    "price_per_meter": 27.7,
+    "moq_meters": 1500,
+    "lead_time_days": 24,
+    "season": "秋冬",
+    "usage": [
+      "运动外套",
+      "鞋面"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "肌理",
+      "弹性"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0095",
+    "fabric_name": "醋酸针织面料",
+    "composition": "100%醋酸纤维",
+    "specs": {
+      "weight_gm2": 160,
+      "width_cm": 160,
+      "yarn_warp": "75D",
+      "yarn_weft": "75D"
+    },
+    "category": "针织",
+    "subcategory": "针织",
+    "supplier": "如意集团",
+    "price_per_meter": 31.9,
+    "moq_meters": 2000,
+    "lead_time_days": 17,
+    "season": "四季",
+    "usage": [
+      "高档连衣裙",
+      "礼服"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "光泽",
+      "垂感"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0096",
+    "fabric_name": "弹力牛仔",
+    "composition": "98%棉 2%氨纶",
+    "specs": {
+      "weight_gm2": 340,
+      "width_cm": 150,
+      "density_warp": 80,
+      "density_weft": 46,
+      "yarn_warp": "10s",
+      "yarn_weft": "10s+70D"
+    },
+    "category": "牛仔/蕾丝",
+    "subcategory": "牛仔/蕾丝",
+    "supplier": "百隆东方",
+    "price_per_meter": 33.4,
+    "moq_meters": 3000,
+    "lead_time_days": 10,
+    "season": "春夏",
+    "usage": [
+      "紧身牛仔裤"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "弹性",
+      "修身"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0097",
+    "fabric_name": "天丝牛仔",
+    "composition": "100%天丝",
+    "specs": {
+      "weight_gm2": 300,
+      "width_cm": 150,
+      "density_warp": 72,
+      "density_weft": 44,
+      "yarn_warp": "10s",
+      "yarn_weft": "10s"
+    },
+    "category": "牛仔/蕾丝",
+    "subcategory": "牛仔/蕾丝",
+    "supplier": "新野纺织",
+    "price_per_meter": 36.5,
+    "moq_meters": 5000,
+    "lead_time_days": 18,
+    "season": "春夏",
+    "usage": [
+      "牛仔裤",
+      "夹克"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "柔软",
+      "环保"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0098",
+    "fabric_name": "色织牛仔布",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 360,
+      "width_cm": 150,
+      "density_warp": 72,
+      "density_weft": 40,
+      "yarn_warp": "7s",
+      "yarn_weft": "7s"
+    },
+    "category": "牛仔/蕾丝",
+    "subcategory": "牛仔/蕾丝",
+    "supplier": "凤竹纺织",
+    "price_per_meter": 39.5,
+    "moq_meters": 500,
+    "lead_time_days": 26,
+    "season": "秋冬",
+    "usage": [
+      "牛仔裤",
+      "牛仔裙"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "经典",
+      "耐磨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0099",
+    "fabric_name": "轻薄牛仔",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 200,
+      "width_cm": 150,
+      "density_warp": 80,
+      "density_weft": 60,
+      "yarn_warp": "21s",
+      "yarn_weft": "21s"
+    },
+    "category": "牛仔/蕾丝",
+    "subcategory": "牛仔/蕾丝",
+    "supplier": "联发纺织",
+    "price_per_meter": 42.6,
+    "moq_meters": 800,
+    "lead_time_days": 19,
+    "season": "四季",
+    "usage": [
+      "夏季牛仔衬衫"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "轻薄",
+      "透气"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0100",
+    "fabric_name": "涤纶仿牛仔",
+    "composition": "100%涤纶",
+    "specs": {
+      "weight_gm2": 220,
+      "width_cm": 150,
+      "density_warp": 90,
+      "density_weft": 70,
+      "yarn_warp": "150D",
+      "yarn_weft": "300D"
+    },
+    "category": "牛仔/蕾丝",
+    "subcategory": "牛仔/蕾丝",
+    "supplier": "华纺股份",
+    "price_per_meter": 45.7,
+    "moq_meters": 1000,
+    "lead_time_days": 12,
+    "season": "春夏",
+    "usage": [
+      "工作服",
+      "校服裤"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "抗皱",
+      "耐磨"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0101",
+    "fabric_name": "蕾丝网眼布",
+    "composition": "100%锦纶",
+    "specs": {
+      "weight_gm2": 60,
+      "width_cm": 150,
+      "yarn_warp": "40D",
+      "yarn_weft": "40D"
+    },
+    "category": "牛仔/蕾丝",
+    "subcategory": "牛仔/蕾丝",
+    "supplier": "美欣达",
+    "price_per_meter": 48.8,
+    "moq_meters": 1500,
+    "lead_time_days": 20,
+    "season": "春夏",
+    "usage": [
+      "婚纱",
+      "内衣"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "精致",
+      "透明"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0102",
+    "fabric_name": "弹力蕾丝",
+    "composition": "90%锦纶 10%氨纶",
+    "specs": {
+      "weight_gm2": 80,
+      "width_cm": 150,
+      "yarn_warp": "40D",
+      "yarn_weft": "40D+20D"
+    },
+    "category": "牛仔/蕾丝",
+    "subcategory": "牛仔/蕾丝",
+    "supplier": "台华新材",
+    "price_per_meter": 51.8,
+    "moq_meters": 2000,
+    "lead_time_days": 13,
+    "season": "秋冬",
+    "usage": [
+      "内衣",
+      "礼服装饰"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "弹性",
+      "精致"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0103",
+    "fabric_name": "水溶蕾丝",
+    "composition": "100%棉",
+    "specs": {
+      "weight_gm2": 90,
+      "width_cm": 140,
+      "yarn_warp": "60s",
+      "yarn_weft": "60s"
+    },
+    "category": "牛仔/蕾丝",
+    "subcategory": "牛仔/蕾丝",
+    "supplier": "辅仁纺织",
+    "price_per_meter": 54.9,
+    "moq_meters": 3000,
+    "lead_time_days": 21,
+    "season": "四季",
+    "usage": [
+      "高档女装",
+      "婚纱"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "精致",
+      "立体"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0104",
+    "fabric_name": "经编蕾丝",
+    "composition": "100%涤纶",
+    "specs": {
+      "weight_gm2": 55,
+      "width_cm": 160,
+      "yarn_warp": "50D",
+      "yarn_weft": "50D"
+    },
+    "category": "牛仔/蕾丝",
+    "subcategory": "牛仔/蕾丝",
+    "supplier": "金太阳纺织",
+    "price_per_meter": 18.0,
+    "moq_meters": 5000,
+    "lead_time_days": 29,
+    "season": "春夏",
+    "usage": [
+      "窗帘",
+      "桌布"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "通透",
+      "花纹"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0105",
+    "fabric_name": "植绒蕾丝",
+    "composition": "底:100%锦纶 绒:粘胶",
+    "specs": {
+      "weight_gm2": 75,
+      "width_cm": 150,
+      "yarn_warp": "40D",
+      "yarn_weft": "40D"
+    },
+    "category": "牛仔/蕾丝",
+    "subcategory": "牛仔/蕾丝",
+    "supplier": "鲁泰纺织",
+    "price_per_meter": 21.1,
+    "moq_meters": 500,
+    "lead_time_days": 7,
+    "season": "春夏",
+    "usage": [
+      "礼服",
+      "装饰"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "立体绒感"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0106",
+    "fabric_name": "西装里布",
+    "composition": "100%涤纶",
+    "specs": {
+      "weight_gm2": 55,
+      "width_cm": 150,
+      "density_warp": 130,
+      "density_weft": 100,
+      "yarn_warp": "50D",
+      "yarn_weft": "50D"
+    },
+    "category": "辅料",
+    "subcategory": "辅料",
+    "supplier": "华孚色纺",
+    "price_per_meter": 7.2,
+    "moq_meters": 800,
+    "lead_time_days": 15,
+    "season": "秋冬",
+    "usage": [
+      "西装",
+      "大衣里布"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "光滑",
+      "抗静电"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0107",
+    "fabric_name": "粘合衬布",
+    "composition": "100%涤纶+热熔胶",
+    "specs": {
+      "weight_gm2": 35,
+      "width_cm": 150,
+      "density_warp": 90,
+      "density_weft": 80,
+      "yarn_warp": "30D",
+      "yarn_weft": "30D"
+    },
+    "category": "辅料",
+    "subcategory": "辅料",
+    "supplier": "溢达集团",
+    "price_per_meter": 9.2,
+    "moq_meters": 1000,
+    "lead_time_days": 23,
+    "season": "四季",
+    "usage": [
+      "衣领",
+      "袖口衬"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "硬挺",
+      "热粘合"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0108",
+    "fabric_name": "弹力网眼",
+    "composition": "85%锦纶 15%氨纶",
+    "specs": {
+      "weight_gm2": 100,
+      "width_cm": 160,
+      "yarn_warp": "40D",
+      "yarn_weft": "40D+20D"
+    },
+    "category": "辅料",
+    "subcategory": "辅料",
+    "supplier": "申洲国际",
+    "price_per_meter": 11.3,
+    "moq_meters": 1500,
+    "lead_time_days": 16,
+    "season": "春夏",
+    "usage": [
+      "运动鞋面",
+      "内衣"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "透气",
+      "弹性"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0109",
+    "fabric_name": "防水拉链布",
+    "composition": "100%涤纶+TPU涂层",
+    "specs": {
+      "weight_gm2": 120,
+      "width_cm": 150,
+      "density_warp": 60,
+      "density_weft": 50,
+      "yarn_warp": "210D",
+      "yarn_weft": "210D"
+    },
+    "category": "辅料",
+    "subcategory": "辅料",
+    "supplier": "万事利",
+    "price_per_meter": 13.4,
+    "moq_meters": 2000,
+    "lead_time_days": 24,
+    "season": "春夏",
+    "usage": [
+      "拉链布带",
+      "户外装备"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "防水"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0110",
+    "fabric_name": "反光条面料",
+    "composition": "100%涤纶+反光涂层",
+    "specs": {
+      "weight_gm2": 80,
+      "width_cm": 150,
+      "density_warp": 100,
+      "density_weft": 90,
+      "yarn_warp": "50D",
+      "yarn_weft": "50D"
+    },
+    "category": "辅料",
+    "subcategory": "辅料",
+    "supplier": "如意集团",
+    "price_per_meter": 15.5,
+    "moq_meters": 3000,
+    "lead_time_days": 17,
+    "season": "秋冬",
+    "usage": [
+      "安全服",
+      "运动鞋"
+    ],
+    "certifications": [
+      "GB 18401 B类"
+    ],
+    "features": [
+      "反光",
+      "警示"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0111",
+    "fabric_name": "羽绒内胆布",
+    "composition": "100%锦纶",
+    "specs": {
+      "weight_gm2": 45,
+      "width_cm": 150,
+      "density_weft": 120,
+      "yarn_warp": "15D",
+      "yarn_weft": "15D"
+    },
+    "category": "辅料",
+    "subcategory": "辅料",
+    "supplier": "百隆东方",
+    "price_per_meter": 17.5,
+    "moq_meters": 5000,
+    "lead_time_days": 10,
+    "season": "四季",
+    "usage": [
+      "羽绒服内胆"
+    ],
+    "certifications": [
+      "GB 18401 C类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "超轻",
+      "防钻绒"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0112",
+    "fabric_name": "无纺衬",
+    "composition": "100%涤纶",
+    "specs": {
+      "weight_gm2": 25,
+      "width_cm": 100
+    },
+    "category": "辅料",
+    "subcategory": "辅料",
+    "supplier": "新野纺织",
+    "price_per_meter": 19.6,
+    "moq_meters": 500,
+    "lead_time_days": 18,
+    "season": "春夏",
+    "usage": [
+      "衣领衬",
+      "袋布衬"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "GOTS有机棉"
+    ],
+    "features": [
+      "一次成型",
+      "低成本"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0113",
+    "fabric_name": "经编间隔织物",
+    "composition": "100%涤纶",
+    "specs": {
+      "weight_gm2": 350,
+      "width_cm": 160,
+      "yarn_warp": "300D",
+      "yarn_weft": "300D"
+    },
+    "category": "辅料",
+    "subcategory": "辅料",
+    "supplier": "凤竹纺织",
+    "price_per_meter": 21.7,
+    "moq_meters": 800,
+    "lead_time_days": 26,
+    "season": "春夏",
+    "usage": [
+      "运动鞋垫",
+      "箱包垫"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100",
+      "GRS认证"
+    ],
+    "features": [
+      "透气",
+      "缓冲"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0114",
+    "fabric_name": "热熔膜",
+    "composition": "TPU膜",
+    "specs": {
+      "weight_gm2": 25,
+      "width_cm": 150
+    },
+    "category": "辅料",
+    "subcategory": "辅料",
+    "supplier": "联发纺织",
+    "price_per_meter": 23.8,
+    "moq_meters": 1000,
+    "lead_time_days": 19,
+    "season": "秋冬",
+    "usage": [
+      "无缝贴合",
+      "鞋面"
+    ],
+    "certifications": [
+      "GB 18401 B类",
+      "Oeko-Tex 100"
+    ],
+    "features": [
+      "无缝",
+      "贴合"
+    ]
+  },
+  {
+    "material_code": "FAB-2024-0115",
+    "fabric_name": "导电布",
+    "composition": "涤纶+铜镍镀层",
+    "specs": {
+      "weight_gm2": 70,
+      "width_cm": 140,
+      "density_warp": 110,
+      "density_weft": 85,
+      "yarn_warp": "68D",
+      "yarn_weft": "68D"
+    },
+    "category": "辅料",
+    "subcategory": "辅料",
+    "supplier": "华纺股份",
+    "price_per_meter": 25.8,
+    "moq_meters": 1500,
+    "lead_time_days": 12,
+    "season": "四季",
+    "usage": [
+      "电磁屏蔽",
+      "电子包装"
+    ],
+    "certifications": [
+      "GB 18401 A类"
+    ],
+    "features": [
+      "导电",
+      "屏蔽"
+    ]
+  }
+]
